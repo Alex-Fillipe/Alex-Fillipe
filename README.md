@@ -18,20 +18,7 @@ Possuo formação técnica em Informática e Redes de Computadores, além de ser
             src="https://custom-icon-badges.demolab.com/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white"
         />
     </a>
-    <a href="https://www.youtube.com/@Conecte_Aqui">
-        <img 
-            alt="YouTube" 
-            title="Meu canal no YouTube" 
-            src="https://custom-icon-badges.demolab.com/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"
-        />
-    </a>
-    <a href="https://www.instagram.com/alex_conecte/">
-        <img 
-            alt="Instagram" 
-            title="Meu Instagram" 
-            src="https://custom-icon-badges.demolab.com/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"
-        />
-    </a>
+   
 </p>
 
 ---
