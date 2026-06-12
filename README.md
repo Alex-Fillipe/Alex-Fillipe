@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Full Stack`**
 
-Me chamo Alex Fillipe e sou desenvolvedor com experiência na criação de sistemas web e desktop. Tenho conhecimento em desenvolvimento com PHP, C#, SQL Server e aplicações completas utilizando arquitetura MVC.
+Me chamo Alex Fillipe e sou desenvolvedor com experiência na criação de sistemas web e desktop. Tenho conhecimento em desenvolvimento com PHP, Laravel, CakePHP,  C#/.NET, SQL Server e aplicações completas utilizando arquitetura MVC.
 
 Possuo formação técnica em Informática e Redes de Computadores, além de ser formado em Análise de Sistemas pelo IFS. Ao longo da minha trajetória, desenvolvi sistemas próprios, incluindo um sistema para igreja e um sistema de delivery, com foco em organização de dados, usabilidade e funcionamento completo do negócio.
 
